@@ -6,7 +6,7 @@ VCORE
 VCORE — учебный многостраничный веб-сайт для игроков VALORANT. Он помогает ознакомиться с форматами тренировок и пройти поэтапную запись на занятие с тренером.
 
 Ссылки
-- Опубликованный сайт: 
+- Опубликованный сайт: https://now4y53.github.io/Project-Golovchenko-V-V/
 - Макет в Figma:  https://www.figma.com/design/GCkOA3jlzEup6x7Y0ucEFK/VCORE?node-id=4-2&t=90LgxgP87NVsYuja-1
 
 		Страницы проекта
