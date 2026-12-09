@@ -74,7 +74,7 @@ nav .active {
     padding: 0;
     display: flex;
     align-items: center;
-    background-image: url("images/hero.png");
+    background-image: url("../images/hero.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
