@@ -9,11 +9,12 @@ VCORE — учебный многостраничный веб-сайт для �
 - Опубликованный сайт: https://now4y53.github.io/Project-Golovchenko-V-V/
 - Макет в Figma:  https://www.figma.com/design/GCkOA3jlzEup6x7Y0ucEFK/VCORE?node-id=4-2&t=90LgxgP87NVsYuja-1
 
-		Страницы проекта
-Страница	HTML-файл	Технология 
-Главная		index.html	CSS Flexbox
-Программы	programs.html	CSS Grid
-Запись		booking.html	Bootstrap 5.3.3
+Страницы проекта
+| Страница | HTML-файл | Технология
+| :---: | :---: | :---: | :---: | 
+| Главная | index.html | CSS Flexbox
+| Программы | programs.html | CSS Grid
+| Запись | booking.html | Bootstrap 5.3.3
 
 
 Интерактивность
