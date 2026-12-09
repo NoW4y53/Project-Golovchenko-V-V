@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>VCORE - Запись</title>
+	<link rel="stylesheet" href="reset.css">
+	<link rel="stylesheet" href="normalize.css">
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+	<link rel="stylesheet" href="booking.css">
+</head>
+
+<body>
+
+<div class="page">
+    <header>
+        <h1>
+            <a href="index.html">VCORE</a>
+        </h1>
+
+        <nav>
+            <a href="index.html">Главная</a>
+            <a>Тренеры</a>
+            <a href="programs.html">Программы</a>
+            <a href="booking.html" class="active"> Запись</a>
+			<a>Отзывы</a>
+        </nav>
+    </header>
+
+<main class="booking-main">
+
+	<div id="booking-form">
+		<h2 class="booking-title">Запись</h2>
+
+		<div class="container-fluid booking-container">
+			<div class="row g-0 booking-panel">
+				<div class="col-12 col-md-5 booking-sidebar">
+					<div class="list-group booking-steps">
+
+						<button type="button" class="list-group-item list-group-item-action active" data-step="1"> Шаг 1. Выберите тип тренировки
+						</button>
+
+						<button type="button" class="list-group-item list-group-item-action" data-step="2">
+						Шаг 2. Выберите тренера
+						</button>
+
+						<button type="button" class="list-group-item list-group-item-action" data-step="3">
+						Шаг 3. Выберите дату и время
+						</button>
+
+						<button type="button" class="list-group-item list-group-item-action" data-step="4">
+						Шаг 4. Оплатите тренировку
+						</button>
+
+					</div>
+				</div>
+
+				<div class="col-12 col-md-7 booking-right">
+					<div class="booking-content" id="step-1">
+						<div class="list-group program-options">
+
+							<label class="list-group-item">
+								<input type="checkbox" class="visually-hidden" name="program" value="demo">
+								<span class="program-name">Разбор демки</span>
+								<span class="program-price">от 1490 руб.*</span>
+							</label>
+
+							<label class="list-group-item">
+								<input type="checkbox" class="visually-hidden" name="program" value="individual">
+								<span class="program-name">Индивидуальная тренировка</span>
+								<span class="program-price">от 790 руб./час*</span>
+							</label>
+
+							<label class="list-group-item">
+								<input type="checkbox" class="visually-hidden" name="program" value="group">
+								<span class="program-name">Групповая тренировка</span>
+								<span class="program-price">от 990 руб./час*</span>
+							</label>
+
+							<label class="list-group-item">
+								<input type="checkbox" class="visually-hidden" name="program" value="joint">
+								<span class="program-name">Совместная игра</span>
+								<span class="program-price">от 990 руб.*</span>
+							</label>
+
+						</div>
+
+						<p class="booking-note">* Цена зависит от выбранного тренера</p>
+
+						<div class="booking-actions">
+							<button type="button" class="btn booking-next" id="next-step">Далее
+							</button>
+						</div>
+
+					</div>
+
+					<div class="booking-content d-none" id="step-2">
+
+						<p class="selected-programs">
+						Выбранные программы: <span id="selected-programs-text"></span>
+						</p>
+
+						<div id="trainerCarousel" class="carousel slide trainer-carousel" data-bs-interval="false">
+							<div class="carousel-inner">
+								<div class="carousel-item active">
+									<div class="trainer-list">
+
+									<label class="trainer-option">
+										<input type="radio" name="trainer" value="Тренер 1" class="visually-hidden">
+										<span class="trainer-name">Тренер 1</span>
+										<span class="trainer-description">
+											Разбор демки: 1790 руб.<br>
+											Индивидуальная тренировка: 1290 руб./час<br>
+											Групповая тренировка: 1290 руб./час<br>
+											Совместная игра: 990 руб.
+										</span>
+									</label>
+
+									<label class="trainer-option">
+										<input type="radio" name="trainer" value="Тренер 2" class="visually-hidden">
+										<span class="trainer-name">Тренер 2</span>
+										<span class="trainer-description">
+											Разбор демки: 1490 руб.<br>
+											Индивидуальная тренировка: 990 руб./час<br>
+											Групповая тренировка: 1190 руб./час<br>
+											Совместная игра: 990 руб.
+										</span>
+									</label>
+
+									<label class="trainer-option">
+										<input type="radio" name="trainer" value="Тренер 3" class="visually-hidden">
+										<span class="trainer-name">Тренер 3</span>
+										<span class="trainer-description">
+											Разбор демки: 1590 руб.<br>
+											Индивидуальная тренировка: 1090 руб./час<br>
+											Групповая тренировка: 1190 руб./час<br>
+											Совместная игра: 1090 руб.
+										</span>
+									</label>
+
+									</div>
+								</div>
+
+								<div class="carousel-item">
+									<div class="trainer-list">
+
+										<label class="trainer-option">
+											<input type="radio" name="trainer" value="Тренер 4" class="visually-hidden">
+											<span class="trainer-name">Тренер 4</span>
+											<span class="trainer-description">
+												Разбор демки: 1690 руб.<br>
+												Индивидуальная тренировка: 1190 руб./час<br>
+												Групповая тренировка: 1290 руб./час<br>
+												Совместная игра: 1190 руб.
+											</span>
+										</label>
+
+										<label class="trainer-option">
+											<input type="radio" name="trainer" value="Тренер 5" class="visually-hidden">
+											<span class="trainer-name">Тренер 5</span>
+											<span class="trainer-description">
+												Разбор демки: 1790 руб.<br>
+												Индивидуальная тренировка: 1290 руб./час<br>
+												Групповая тренировка: 1290 руб./час<br>
+												Совместная игра: 990 руб.
+											</span>
+										</label>
+
+										<label class="trainer-option">
+											<input type="radio" name="trainer" value="Тренер 6" class="visually-hidden">
+											<span class="trainer-name">Тренер 6</span>
+											<span class="trainer-description">
+												Разбор демки: 1490 руб.<br>
+												Индивидуальная тренировка: 990 руб./час<br>
+												Групповая тренировка: 1290 руб./час<br>
+												Совместная игра: 1090 руб.
+											</span>
+										</label>
+
+									</div>
+								</div>
+							</div>
+
+							<button class="carousel-control-prev trainer-arrow" type="button" data-bs-target="#trainerCarousel" data-bs-slide="prev" aria-label="Предыдущие тренеры">
+								<span class="carousel-control-prev-icon" aria-hidden="true"></span>
+							</button>
+
+							<button class="carousel-control-next trainer-arrow" type="button" data-bs-target="#trainerCarousel" data-bs-slide="next" aria-label="Следующие тренеры">
+								<span class="carousel-control-next-icon" aria-hidden="true"></span>
+							</button>
+
+						</div>
+
+						<div class="booking-actions">
+							<button type="button" class="btn booking-next" id="next-trainer">	Далее
+							</button>
+						</div>
+
+					</div>
+
+					<section class="booking-content d-none" id="step-3">
+
+						<h3 class="step-heading">Дата и время тренировки*</h3>
+
+						<div class="row g-3 calendar-layout">
+
+							<div class="col-12 col-lg-7">
+
+								<div class="calendar-header">
+									<button type="button" class="calendar-month-button" id="prev-month" aria-label="Предыдущий месяц">‹</button>
+									<span id="calendar-month"></span>
+									<button type="button" class="calendar-month-button" id="next-month" aria-label="Следующий месяц">›</button>
+								</div>
+
+								<div class="calendar-weekdays">
+									<span>Пн</span>
+									<span>Вт</span>
+									<span>Ср</span>
+									<span>Чт</span>
+									<span>Пт</span>
+									<span>Сб</span>
+									<span>Вс</span>
+								</div>
+
+								<div class="calendar-days" id="calendar-days"></div>
+
+							</div>
+
+							<div class="col-12 col-lg-5">
+
+								<p class="time-heading">Доступное время:</p>
+
+								<div class="row row-cols-2 g-2 time-options" id="time-options">
+									<div class="col"><button type="button" class="time-button" data-time="11:00">11:00</button></div>
+									<div class="col"><button type="button" class="time-button" data-time="15:30">15:30</button></div>
+									<div class="col"><button type="button" class="time-button" data-time="12:30">12:30</button></div>
+									<div class="col"><button type="button" class="time-button" data-time="17:00">17:00</button></div>
+									<div class="col"><button type="button" class="time-button" data-time="14:00">14:00</button></div>
+									<div class="col"><button type="button" class="time-button" data-time="18:30">18:30</button></div>
+								</div>
+
+							</div>
+						</div>
+
+						<p class="calendar-note">
+						* Дата и время тренировки могут быть изменены не позднее чем за 3 суток до выбранного времени без потери средств. В ином случае сервис вернёт лишь 50% средств. Невозможно записаться на тренировку раньше чем за 3 суток. Пожалуйста, внимательно выбирайте дату и время записи.
+						</p>
+
+						<div class="booking-actions">
+							<button type="button" class="btn booking-next" id="next-date">Далее</button>
+						</div>
+
+					</section>
+
+					<section class="booking-content d-none" id="step-4">
+
+						<h3 class="step-heading">Выберите способ оплаты</h3>
+
+						<div class="payment-area">
+
+							<label for="payment-method" class="payment-label">Способ оплаты</label>
+
+							<select class="form-select payment-select" id="payment-method">
+								<option value="" selected>Выберите способ оплаты</option>
+								<option value="sbp">СБП (QR-код)</option>
+								<option value="card">Картой на сайте</option>
+								<option value="yumoney">Онлайн-кошелёк ЮMoney</option>
+							</select>
+
+							<div id="payment-sbp" class="payment-details d-none">
+								<h4>Оплата через СБП</h4>
+								<div class="qr-placeholder">
+									<span>QR</span>
+								</div>
+							</div>
+
+							<div id="payment-card" class="payment-details d-none">
+								<h4>Банковская карта</h4>
+
+								<div class="row g-2">
+									<div class="col-12">
+										<label for="card-number" class="form-label">Номер карты</label>
+										<input type="text" class="form-control payment-input" id="card-number" placeholder="0000 0000 0000 0000" maxlength="19" inputmode="numeric" autocomplete="off">
+									</div>
+
+									<div class="col-6">
+										<label for="card-expiry" class="form-label">Срок действия</label>
+										<input type="text" class="form-control payment-input" id="card-expiry" placeholder="ММ/ГГ" maxlength="5" autocomplete="off">
+									</div>
+
+									<div class="col-6">
+										<label for="card-cvv" class="form-label">CVV</label>
+										<input type="password" class="form-control payment-input" id="card-cvv" placeholder="***" maxlength="3" autocomplete="off">
+									</div>
+								</div>
+
+							</div>
+
+							<div id="payment-yumoney" class="payment-details d-none">
+								<h4>ЮMoney</h4>
+								<p>Для оплаты будет использоваться электронный кошелёк ЮMoney.</p>
+							</div>
+
+						</div>
+
+						<div class="booking-actions">
+							<button type="button" class="btn booking-next" id="finish-booking">	Далее
+							</button>
+						</div>
+					</section>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<section class="booking-success d-none" id="booking-success">
+
+		<div class="success-icon">
+			<img src="images/галочка_вектор.svg" alt="Успешная запись">
+		</div>
+
+		<h2>Вы успешно записались!</h2>
+
+		<div class="success-actions">
+			<a href="index.html" class="btn success-home">Вернуться на главную</a>
+			<a href="booking.html" class="btn success-again">Перейти к записи</a>
+		</div>
+
+	</section>
+
+</main>
+
+	<footer id="social">
+    <h2>VCORE</h2>
+    <div class="footer-links">
+        <a href="index.html">Главная</a>
+        <a>Тренеры</a>
+        <a href="#programs.html">Программы</a>
+        <a href="booking.html">Запись</a>
+		<a>Отзывы</a>
+    </div>
+    <p>Социальные сети</p>
+    </footer>
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="booking.js"></script>
+</body>
+</html>
