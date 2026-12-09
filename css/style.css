@@ -1,0 +1,436 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #1b1b22;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.page {
+    width: 100%;
+    max-width: 1920px;
+    margin: 0 auto;
+    background: #0d0d0f;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+section {
+    padding: 45px 8%;
+}
+
+section h2 {
+    text-align: center;
+    font-weight: normal;
+}
+
+header {
+    max-width: 1340px;
+    margin: 0 auto;
+    padding: 24px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 42px;
+    font-weight: normal;
+}
+
+header h1 a {
+    font-size: inherit;
+    color: white;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 36px;
+}
+
+nav a {
+    font-size: 18px;
+}
+
+nav a:hover,
+nav .active {
+    color: #ff1748;
+}
+
+.hero {
+    width: 100%;
+    height: 850px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    background-image: url("images/hero.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-container {
+    width: 100%;
+    max-width: 1340px;
+    margin: 0 auto;
+    padding: 0 24px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.hero-text {
+    width: 650px;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 48px 40px;
+    margin: 0;
+    text-align: center;
+    background: rgba(15, 15, 18, 0.8);
+    border-radius: 40px;
+}
+
+.hero-text h2 {
+    font-size: 64px;
+    line-height: 1.1;
+    margin: 0 0 28px;
+}
+
+.hero-text p {
+    font-size: 20px;
+    line-height: 1.4;
+    max-width: 480px;
+    margin: 0 auto 32px;
+    text-align: center;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.button {
+    display: inline-block;
+    margin: 8px;
+    padding: 12px 20px;
+    background: #ff1748;
+    border-radius: 40px;
+    font-size: 24px;
+}
+
+.button-dark {
+    display: inline-block;
+    padding: 12px 20px;
+    border-radius: 40px;
+    background: #222;
+    color: white;
+    text-decoration: none;
+    font-size: 24px;
+}
+
+.hero-buttons .button,
+.hero-buttons .button-dark {
+    margin: 0;
+    padding: 14px 22px;
+    font-size: 20px;
+}
+
+#areas h2 {
+    margin: 96px 0;
+    font-size: 64px;
+}
+
+.areas {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.card {
+    flex: 1 1 180px;
+    max-width: 210px;
+    min-width: 160px;
+    min-height: 320px;
+    box-sizing: border-box;
+    padding: 18px 8px;
+    text-align: center;
+    background: #1d1d25;
+    border: 1px solid #B8B8B8;
+}
+
+.card img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    padding: 16px;
+}
+
+.card h3 {
+    font-size: 24px;
+    margin: 0;
+}
+
+.card p {
+    font-size: 24px;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+    margin-top: 32px;
+}
+
+.center {
+    text-align: center;
+    margin-top: 128px;
+}
+
+.offer {
+    display: flex;
+    flex-wrap: wrap;
+    width: 80%;
+    max-width: 1100px;
+    margin: 45px auto;
+    padding: 0;
+    background: #1d1d25;
+    border: 1px solid #B8B8B8;
+}
+
+.offer img {
+    display: block;
+    width: 35%;
+    min-width: 220px;
+    flex: 1 1 300px;
+    object-fit: cover;
+    object-position: center top;
+}
+
+.offer-text {
+    flex: 2 1 400px;
+    min-width: 0;
+    padding: 24px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+}
+
+.offer-labels {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 32px;
+}
+
+.offer-labels .red {
+    color: #ff1748;
+    font-size: 26px;
+    margin: 0;
+}
+
+.beginner {
+    background: #ff1748;
+    color: white;
+    font-size: 18px;
+    padding: 8px 16px;
+    border-radius: 20px;
+    white-space: nowrap;
+}
+
+.offer-text h2 {
+    text-align: left;
+    font-size: 36px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.offer-text > p {
+    font-size: 22px;
+    line-height: 1.35;
+    margin-bottom: 28px;
+}
+
+.offer-text ol {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    list-style: decimal;
+    padding-left: 36px;
+    margin: 0;
+}
+
+.offer-text li {
+    font-size: 22px;
+    line-height: 1.3;
+    padding: 16px 8px;
+    border-bottom: 1px solid #45454d;
+}
+
+.offer-text li:first-child { /* first-child выбирает первый пункт списка и добавляет линию сверху.*/
+    border-top: 1px solid #45454d;
+}
+
+.price {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: auto;
+	padding-top: 20px;
+}
+
+.price h3 {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.price .button {
+    font-size: 22px;
+    margin: 0;
+    padding: 14px 24px;
+    border-radius: 10px;
+}
+
+#trainers {
+    padding: 80px 8%;
+}
+
+#trainers h2 {
+    font-size: 48px;
+    font-weight: normal;
+    margin-bottom: 64px;
+}
+
+.advantages {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
+
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.card1 {
+    flex: 1 1 280px;
+    max-width: 310px;
+    min-width: 220px;
+    min-height: 195px;
+    box-sizing: border-box;
+
+    padding: 20px 14px;
+    text-align: center;
+    background: #1d1d25;
+    border: 1px solid #B8B8B8;
+}
+
+.card1 img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+.card1 h3 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 16px;
+}
+
+.card1 p {
+    font-size: 17px;
+    line-height: 1.3;
+}
+
+.faq {
+    width: 100%;
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 80px 24px;
+    box-sizing: border-box;
+}
+
+.faq h2 {
+    font-size: 48px;
+    font-weight: normal;
+    text-align: left;
+    margin: 0 0 48px;
+}
+
+details {
+    background: #1d1d25;
+    border: 1px solid #45454d;
+    padding: 22px 24px;
+}
+
+summary {
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: normal;
+    line-height: 1.4;
+}
+
+details p {
+    color: #ccc;
+    font-size: 18px;
+    line-height: 1.4;
+    margin-top: 12px;
+}
+
+/* ПОДВАЛ */
+
+footer {
+    max-width: 1340px;
+    margin: 0 auto;
+    padding: 60px 24px;
+    box-sizing: border-box;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+footer h2 {
+    font-size: 42px;
+    font-weight: normal;
+    margin: 0;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px 32px;
+    max-width: 350px;
+}
+
+.footer-links a {
+    font-size: 18px;
+}
+
+footer p {
+    font-size: 18px;
+}
+
+footer a:hover {
+    color: #ff1748;
+}
+
+footer a:hover {
+    color: #ff1748;
+}
